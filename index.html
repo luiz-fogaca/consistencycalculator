@@ -8,7 +8,29 @@
 </head>
 
 <body>
+    <h1>CONSISTENCY CALCULATOR</h1>
 
+    <form id="formtochoose">
+        <label for="cb">Previous consistency:</label>
+        <input type="number" id="cb" step="any">
+
+        <label for="db">Previous days:</label>
+        <input type="number" id="db" step="1">
+
+        <label for="d">Days:</label>
+
+        <label for="s">Actual time (in min):</label>
+        <input type="number" id="s" step="1">
+
+        <label for="r">Required time (in min):</label>
+        <input type="number" id="r" step="1">
+
+        <button type="submit" id="calculate">Calculate</button>
+    </form>
+
+    <div id="result">
+        <p id="result">Consistency: <strong id="c">0</strong></p>
+    </div>
 </body>
 
 </html>
