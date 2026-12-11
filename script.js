@@ -6,12 +6,13 @@ form.addEventListener('submit', function (event) {
     event.preventDefault();
 
     const cb = parseFloat(document.getElementById('cb').value);
-    const s = parseFloat(document.getElementById('s').value);
+    let s = parseFloat(document.getElementById('s').value);
     let r = parseFloat(document.getElementById('r').value);
     let d = parseFloat(document.getElementById('d').value);
 
     if (r === 0) {
         r = 1;
+        s = 1;
     }
     if (d === 0) {
         d = 1;
