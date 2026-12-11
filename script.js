@@ -10,9 +10,16 @@ form.addEventListener('submit', function (event) {
     const r = parseFloat(document.getElementById('r').value);
     const d = parseFloat(document.getElementById('d').value);
 
+    if (r === 0) {
+        r = 1;
+    }
+    if (d === 0) {
+        d = 1;
+    }
+
     const c = (cb * (d - 1) + Math.min((s / r), 1)) / d;
 
-    display.textContent = c;
+    display.textContent = Math.round(c * 1000) / 1000;
 
     displayscreen.hidden = false;
     form.hidden = true;
