@@ -69,6 +69,17 @@ label {
     align-items: center;
 }
 
+#darktheme {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    height: 20px;
+    font-size: 10px;
+    padding: 4px 8px;
+    background-color: black;
+    border-radius: 10px;
+}
+
 [hidden] {
     display: none !important;
 }
