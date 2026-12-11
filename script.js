@@ -7,8 +7,8 @@ form.addEventListener('submit', function (event) {
 
     const cb = parseFloat(document.getElementById('cb').value);
     const s = parseFloat(document.getElementById('s').value);
-    const r = parseFloat(document.getElementById('r').value);
-    const d = parseFloat(document.getElementById('d').value);
+    let r = parseFloat(document.getElementById('r').value);
+    let d = parseFloat(document.getElementById('d').value);
 
     if (r === 0) {
         r = 1;
