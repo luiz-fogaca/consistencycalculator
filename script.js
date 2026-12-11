@@ -1,5 +1,6 @@
 const form = document.getElementById('formtochoose');
 const display = document.getElementById('c');
+const displayscreen = document.getElementById('displayscreen');
 
 form.addEventListener('submit', function (event) {
     event.preventDefault();
@@ -13,4 +14,7 @@ form.addEventListener('submit', function (event) {
     const c = (cb * db + Math.min((s / r), 1)) / d;
 
     display.textContent = c;
+
+    displayscreen.hidden = false;
+    form.hidden = true;
 })
